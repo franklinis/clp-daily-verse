@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-07",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "2 பேதுரு 1:4",
+      "text": "இச்சையினால் உலகத்திலுண்டான கேட்டுக்குத் தப்பி, திவ்விய சுபாவத்துக்குப் பங்குள்ளவர்களாகும்பொருட்டு, மகா மேன்மையும் அருமையுமான வாக்குத்தத்தங்களும் அவைகளினாலே நமக்கு அளிக்கப்பட்டிருக்கிறது."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "2 Peter 1:4",
+      "text": "Whereby are given unto us exceeding great and precious promises: that by these ye might be partakers of the divine nature, having escaped the corruption that is in the world through lust."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "2. Petrus 1,4",
+      "text": "Durch welche uns die teuren und allergrößten Verheißungen geschenkt sind, nämlich, daß ihr dadurch teilhaftig werdet der göttlichen Natur, so ihr fliehet die vergängliche Lust der Welt."
+    }
+  },
+  "topics": [
+    "reward",
+    "desires",
+    "world",
+    "promises"
+  ],
+  "images": {
+    "ta": "2026/12/07-ta.png",
+    "en": "2026/12/07-en.png",
+    "de": "2026/12/07-de.png"
+  },
+  "scene": "2026/12/07-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/07-ta.mp4",
+    "en": "2026/12/07-en.mp4",
+    "de": "2026/12/07-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": false
+  },
+  "refresh": false
+}

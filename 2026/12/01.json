@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-01",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "யோவான் 6:27",
+      "text": "அழிந்துபோகிற போஜனத்திற்காக அல்ல, நித்தியஜீவன்வரைக்கும் நிலைநிற்கிற போஜனத்திற்காகவே கிரியை நடப்பியுங்கள்; அதை மனுஷகுமாரன் உங்களுக்குக் கொடுப்பார்; அவரைப் பிதாவாகிய தேவன் முத்திரித்திருக்கிறார் என்றார்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "John 6:27",
+      "text": "Labour not for the meat which perisheth, but for that meat which endureth unto everlasting life, which the Son of man shall give unto you: for him hath God the Father sealed."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Johannes 6,27",
+      "text": "Wirket Speise, nicht, die vergänglich ist, sondern die da bleibt in das ewige Leben, welche euch des Menschen Sohn geben wird; denn den hat Gott der Vater versiegelt."
+    }
+  },
+  "topics": [
+    "eternal life",
+    "Jesus",
+    "food"
+  ],
+  "images": {
+    "ta": "2026/12/01-ta.png",
+    "en": "2026/12/01-en.png",
+    "de": "2026/12/01-de.png"
+  },
+  "scene": "2026/12/01-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/01-ta.mp4",
+    "en": "2026/12/01-en.mp4",
+    "de": "2026/12/01-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": false
+  },
+  "refresh": false
+}
