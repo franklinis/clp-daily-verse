@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-02",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "சங்கீதம் 119:165",
+      "text": "உம்முடைய வேதத்தை நேசிக்கிறவர்களுக்கு மிகுந்த சமாதானமுண்டு; அவர்களுக்கு இடறலில்லை."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Psalm 119:165",
+      "text": "Great peace have they which love thy law: and nothing shall offend them."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Psalm 119,165",
+      "text": "Großen Frieden haben, die dein Gesetz lieben; sie werden nicht straucheln."
+    }
+  },
+  "topics": [
+    "law",
+    "peace"
+  ],
+  "images": {
+    "ta": "2026/12/02-ta.png",
+    "en": "2026/12/02-en.png",
+    "de": "2026/12/02-de.png"
+  },
+  "scene": "2026/12/02-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/02-ta.mp4",
+    "en": "2026/12/02-en.mp4",
+    "de": "2026/12/02-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": true
+  },
+  "refresh": false
+}

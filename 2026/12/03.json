@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-03",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "1 கொரிந்தியர் 15:56",
+      "text": "மரணத்தின் கூர் பாவம், பாவத்தின் பெலன் நியாயப்பிரமாணம்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "1 Corinthians 15:56",
+      "text": "The sting of death is sin; and the strength of sin is the law."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "1. Korinther 15,56",
+      "text": "Aber der Stachel des Todes ist die Sünde; die Kraft aber der Sünde ist das Gesetz."
+    }
+  },
+  "topics": [
+    "sin",
+    "law",
+    "idols"
+  ],
+  "images": {
+    "ta": "2026/12/03-ta.png",
+    "en": "2026/12/03-en.png",
+    "de": "2026/12/03-de.png"
+  },
+  "scene": "2026/12/03-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/03-ta.mp4",
+    "en": "2026/12/03-en.mp4",
+    "de": "2026/12/03-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": false
+  },
+  "refresh": false
+}

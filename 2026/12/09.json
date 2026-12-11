@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-09",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "கொலோசெயர் 3:14",
+      "text": "இவை எல்லாவற்றின்மேலும், பூரணசற்குணத்தின் கட்டாகிய அன்பைத் தரித்துக்கொள்ளுங்கள்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Colossians 3:14",
+      "text": "And above all these things put on charity, which is the bond of perfectness."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Kolosser 3,14",
+      "text": "Über alles aber ziehet an die Liebe, die da ist das Band der Vollkommenheit."
+    }
+  },
+  "topics": [
+    "love",
+    "community",
+    "blameless"
+  ],
+  "images": {
+    "ta": "2026/12/09-ta.png",
+    "en": "2026/12/09-en.png",
+    "de": "2026/12/09-de.png"
+  },
+  "scene": "2026/12/09-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/09-ta.mp4",
+    "en": "2026/12/09-en.mp4",
+    "de": "2026/12/09-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": false
+  },
+  "refresh": false
+}

@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-04",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "எபிரெயர் 4:16",
+      "text": "ஆதலால், நாம் இரக்கத்தைப் பெறவும், ஏற்ற சமயத்தில் சகாயஞ்செய்யுங்கிருபையை அடையவும், தைரியமாய்க் கிருபாசனத்தண்டையிலே சேரக்கடவோம்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Hebrews 4:16",
+      "text": "Let us therefore come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Hebräer 4,16",
+      "text": "Darum laßt uns hinzutreten mit Freudigkeit zu dem Gnadenstuhl, auf daß wir Barmherzigkeit empfangen und Gnade finden auf die Zeit, wenn uns Hilfe not sein wird."
+    }
+  },
+  "topics": [
+    "grace",
+    "prayer",
+    "mercy"
+  ],
+  "images": {
+    "ta": "2026/12/04-ta.png",
+    "en": "2026/12/04-en.png",
+    "de": "2026/12/04-de.png"
+  },
+  "scene": "2026/12/04-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/04-ta.mp4",
+    "en": "2026/12/04-en.mp4",
+    "de": "2026/12/04-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": true
+  },
+  "refresh": false
+}
