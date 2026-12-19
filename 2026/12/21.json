@@ -35,5 +35,10 @@
     "en": "2026/12/21-en.mp4",
     "de": "2026/12/21-de.mp4"
   },
-  "narrated": true
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": false
+  },
+  "refresh": false
 }
