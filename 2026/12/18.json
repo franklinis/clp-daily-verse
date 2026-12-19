@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-18",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "உபாகமம் 6:25",
+      "text": "நம்முடைய தேவனாகிய கர்த்தர் நமக்குக் கட்டளையிட்டபடியே நாம் அவர் சமுகத்தில் இந்த எல்லாக்கட்டளைகளின்படியும் செய்யச் சாவதானமாயிருந்தால், நமக்கு நீதியாயிருக்கும் என்று சொல்வாயாக."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Deuteronomy 6:25",
+      "text": "And it shall be our righteousness, if we observe to do all these commandments before the LORD our God, as he hath commanded us."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "5. Mose 6,25",
+      "text": "Und es wird unsre Gerechtigkeit sein vor dem HERRN, unserm Gott, so wir tun und halten alle diese Gebote, wie er uns geboten hat."
+    }
+  },
+  "topics": [
+    "obedience",
+    "law",
+    "righteousness"
+  ],
+  "images": {
+    "ta": "2026/12/18-ta.png",
+    "en": "2026/12/18-en.png",
+    "de": "2026/12/18-de.png"
+  },
+  "scene": "2026/12/18-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/18-ta.mp4",
+    "en": "2026/12/18-en.mp4",
+    "de": "2026/12/18-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": true
+  },
+  "refresh": false
+}

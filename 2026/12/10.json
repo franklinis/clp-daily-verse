@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-10",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "ரோமர் 12:10",
+      "text": "சகோதர சிநேகத்திலே ஒருவர்மேலொருவர் பட்சமாயிருங்கள்; கனம்பண்ணுகிறதிலே ஒருவருக்கொருவர் முந்திக்கொள்ளுங்கள்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Romans 12:10",
+      "text": "Be kindly affectioned one to another with brotherly love; in honour preferring one another."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Römer 12,10",
+      "text": "Die brüderliche Liebe untereinander sei herzlich. Einer komme dem andern mit Ehrerbietung zuvor."
+    }
+  },
+  "topics": [
+    "love",
+    "neighbor"
+  ],
+  "images": {
+    "ta": "2026/12/10-ta.png",
+    "en": "2026/12/10-en.png",
+    "de": "2026/12/10-de.png"
+  },
+  "scene": "2026/12/10-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/10-ta.mp4",
+    "en": "2026/12/10-en.mp4",
+    "de": "2026/12/10-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": true
+  },
+  "refresh": false
+}

@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-14",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "சங்கீதம் 13:5-6",
+      "text": "நான் உம்முடைய கிருபையின்மேல் நம்பிக்கையாயிருக்கிறேன்; உம்முடைய இரட்சிப்பினால் என் இருதயம் களிகூரும். கர்த்தர் எனக்கு நன்மைசெய்தபடியால் அவரைப் பாடுவேன்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Psalm 13:5-6",
+      "text": "But I have trusted in thy mercy; my heart shall rejoice in thy salvation. I will sing unto the LORD, because he hath dealt bountifully with me."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Psalm 13,5-6",
+      "text": "Ich hoffe aber darauf, daß du so gnädig bist; mein Herz freut sich, daß du so gerne hilfst. Ich will dem HERRN singen, daß er so wohl an mir tut."
+    }
+  },
+  "topics": [
+    "trust",
+    "worship",
+    "heart",
+    "singing"
+  ],
+  "images": {
+    "ta": "2026/12/14-ta.png",
+    "en": "2026/12/14-en.png",
+    "de": "2026/12/14-de.png"
+  },
+  "scene": "2026/12/14-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/14-ta.mp4",
+    "en": "2026/12/14-en.mp4",
+    "de": "2026/12/14-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": true
+  },
+  "refresh": false
+}

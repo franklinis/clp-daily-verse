@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-05",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "நீதிமொழிகள் 21:21",
+      "text": "நீதியையும் தயையையும் பின்பற்றுகிறவன் ஜீவனையும் நீதியையும் மகிமையையும் கண்டடைவான்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Proverbs 21:21",
+      "text": "He that followeth after righteousness and mercy findeth life, righteousness, and honour."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Sprüche 21,21",
+      "text": "Wer der Gerechtigkeit und Güte nachjagt, der findet Leben, Gerechtigkeit und Ehre."
+    }
+  },
+  "topics": [
+    "love",
+    "righteousness",
+    "life"
+  ],
+  "images": {
+    "ta": "2026/12/05-ta.png",
+    "en": "2026/12/05-en.png",
+    "de": "2026/12/05-de.png"
+  },
+  "scene": "2026/12/05-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/05-ta.mp4",
+    "en": "2026/12/05-en.mp4",
+    "de": "2026/12/05-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": true
+  },
+  "refresh": false
+}

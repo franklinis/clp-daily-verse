@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-19",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "ரோமர் 10:9",
+      "text": "என்னவென்றால், கர்த்தராகிய இயேசுவை நீ உன் வாயினாலே அறிக்கையிட்டு, தேவன் அவரை மரித்தோரிலிருந்து எழுப்பினாரென்று உன் இருதயத்திலே விசுவாசித்தால் இரட்சிக்கப்படுவாய்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Romans 10:9",
+      "text": "That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Römer 10,9",
+      "text": "Denn so du mit deinem Munde bekennst Jesum, daß er der HERR sei, und glaubst in deinem Herzen, daß ihn Gott von den Toten auferweckt hat, so wirst du selig."
+    }
+  },
+  "topics": [
+    "faith",
+    "speaking",
+    "Jesus",
+    "confession",
+    "acknowledging"
+  ],
+  "images": {
+    "ta": "2026/12/19-ta.png",
+    "en": "2026/12/19-en.png",
+    "de": "2026/12/19-de.png"
+  },
+  "scene": "2026/12/19-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/19-ta.mp4",
+    "en": "2026/12/19-en.mp4",
+    "de": "2026/12/19-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": true
+  },
+  "refresh": false
+}

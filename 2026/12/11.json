@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-11",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "நீதிமொழிகள் 10:12",
+      "text": "பகை விரோதங்களை எழுப்பும்; அன்போ சகல பாவங்களையும் மூடும்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Proverbs 10:12",
+      "text": "Hatred stirreth up strifes: but love covereth all sins."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Sprüche 10,12",
+      "text": "Haß erregt Hader; aber Liebe deckt zu alle Übertretungen."
+    }
+  },
+  "topics": [
+    "love",
+    "anger",
+    "evil"
+  ],
+  "images": {
+    "ta": "2026/12/11-ta.png",
+    "en": "2026/12/11-en.png",
+    "de": "2026/12/11-de.png"
+  },
+  "scene": "2026/12/11-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/11-ta.mp4",
+    "en": "2026/12/11-en.mp4",
+    "de": "2026/12/11-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": false
+  },
+  "refresh": false
+}

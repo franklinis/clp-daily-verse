@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-08",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "சங்கீதம் 119:160",
+      "text": "உம்முடைய வசனம் சமூலமும் சத்தியம், உம்முடைய நீதி நியாயமெல்லாம் நித்தியம்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Psalm 119:160",
+      "text": "Thy word is true from the beginning: and every one of thy righteous judgments endureth for ever."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Psalm 119,160",
+      "text": "Dein Wort ist nichts denn Wahrheit; alle Rechte deiner Gerechtigkeit währen ewiglich."
+    }
+  },
+  "topics": [
+    "reliability",
+    "law",
+    "Word of God"
+  ],
+  "images": {
+    "ta": "2026/12/08-ta.png",
+    "en": "2026/12/08-en.png",
+    "de": "2026/12/08-de.png"
+  },
+  "scene": "2026/12/08-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/08-ta.mp4",
+    "en": "2026/12/08-en.mp4",
+    "de": "2026/12/08-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": false
+  },
+  "refresh": false
+}
