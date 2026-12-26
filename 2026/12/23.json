@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-23",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "ஏசாயா 40:31",
+      "text": "கர்த்தருக்குக் காத்திருக்கிறவர்களோ புதுப்பெலனடைந்து, கழுகுகளைப்போலச் செட்டைகளை அடித்து எழும்புவார்கள்; அவர்கள் ஓடினாலும் இளைப்படையார்கள், நடந்தாலும் சோர்ந்துபோகார்கள்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Isaiah 40:31",
+      "text": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Jesaja 40,31",
+      "text": "Aber die auf den HERRN harren, kriegen neue Kraft, daß sie auffahren mit Flügeln wie Adler, daß sie laufen und nicht matt werden, daß sie wandeln und nicht müde werden."
+    }
+  },
+  "topics": [
+    "hope",
+    "encouragement",
+    "strength",
+    "promises"
+  ],
+  "images": {
+    "ta": "2026/12/23-ta.png",
+    "en": "2026/12/23-en.png",
+    "de": "2026/12/23-de.png"
+  },
+  "scene": "2026/12/23-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/23-ta.mp4",
+    "en": "2026/12/23-en.mp4",
+    "de": "2026/12/23-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": true
+  },
+  "refresh": false
+}

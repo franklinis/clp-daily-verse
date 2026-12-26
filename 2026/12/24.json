@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-24",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "ஏசாயா 7:14",
+      "text": "ஆதலால் ஆண்டவர் தாமே உங்களுக்கு ஒரு அடையாளத்தைக் கொடுப்பார்; இதோ, ஒரு கன்னிகை கர்ப்பவதியாகி ஒரு குமாரனைப் பெறுவாள், அவருக்கு இம்மானுவேல் என்று பேரிடுவாள்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Isaiah 7:14",
+      "text": "Therefore the Lord himself shall give you a sign; Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Jesaja 7,14",
+      "text": "Darum so wird euch der HERR selbst ein Zeichen geben: Siehe, eine Jungfrau ist schwanger und wird einen Sohn gebären, den wird sie heißen Immanuel."
+    }
+  },
+  "topics": [
+    "christmas",
+    "Jesus",
+    "miracles",
+    "prophecy"
+  ],
+  "images": {
+    "ta": "2026/12/24-ta.png",
+    "en": "2026/12/24-en.png",
+    "de": "2026/12/24-de.png"
+  },
+  "scene": "2026/12/24-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/24-ta.mp4",
+    "en": "2026/12/24-en.mp4",
+    "de": "2026/12/24-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": true
+  },
+  "refresh": false
+}

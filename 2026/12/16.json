@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-16",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "ரோமர் 14:3",
+      "text": "புசிக்கிறவன் புசியாதிருக்கிறவனை அற்பமாயெண்ணாதிருப்பானாக; புசியாதிருக்கிறவனும் புசிக்கிறவனைக் குற்றவாளியாகத் தீர்க்காதிருப்பானாக; தேவன் அவனை ஏற்றுக்கொண்டாரே."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Romans 14:3",
+      "text": "Let not him that eateth despise him that eateth not; and let not him which eateth not judge him that eateth: for God hath received him."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Römer 14,3",
+      "text": "Welcher ißt, der verachte den nicht, der da nicht ißt; und welcher nicht ißt, der richte den nicht, der da ißt; denn Gott hat ihn aufgenommen."
+    }
+  },
+  "topics": [
+    "judgment",
+    "food"
+  ],
+  "images": {
+    "ta": "2026/12/16-ta.png",
+    "en": "2026/12/16-en.png",
+    "de": "2026/12/16-de.png"
+  },
+  "scene": "2026/12/16-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/16-ta.mp4",
+    "en": "2026/12/16-en.mp4",
+    "de": "2026/12/16-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": false
+  },
+  "refresh": false
+}

@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-17",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "நீதிமொழிகள் 22:6",
+      "text": "பிள்ளையானவன் நடக்கவேண்டிய வழியிலே அவனை நடத்து; அவன் முதிர்வயதிலும் அதை விடாதிருப்பான்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Proverbs 22:6",
+      "text": "Train up a child in the way he should go: and when he is old, he will not depart from it."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Sprüche 22,6",
+      "text": "Wie man einen Knaben gewöhnt, so läßt er nicht davon, wenn er alt wird."
+    }
+  },
+  "topics": [
+    "righteousness",
+    "family",
+    "children"
+  ],
+  "images": {
+    "ta": "2026/12/17-ta.png",
+    "en": "2026/12/17-en.png",
+    "de": "2026/12/17-de.png"
+  },
+  "scene": null,
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/17-ta.mp4",
+    "en": "2026/12/17-en.mp4",
+    "de": "2026/12/17-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": false
+  },
+  "refresh": false
+}

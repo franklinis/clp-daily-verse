@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-28",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "எபேசியர் 5:31",
+      "text": "இதினிமித்தம் மனுஷன் தன் தகப்பனையும் தன் தாயையும் விட்டு, தன் மனைவியுடன் இசைந்து, இருவரும் ஒரே மாம்சமாயிருப்பார்கள்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Ephesians 5:31",
+      "text": "For this cause shall a man leave his father and mother, and shall be joined unto his wife, and they two shall be one flesh."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Epheser 5,31",
+      "text": "Um deswillen wird ein Mensch verlassen Vater und Mutter und seinem Weibe anhangen, und werden die zwei ein Fleisch sein."
+    }
+  },
+  "topics": [
+    "marriage",
+    "body",
+    "sexuality"
+  ],
+  "images": {
+    "ta": "2026/12/28-ta.png",
+    "en": "2026/12/28-en.png",
+    "de": "2026/12/28-de.png"
+  },
+  "scene": "2026/12/28-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/28-ta.mp4",
+    "en": "2026/12/28-en.mp4",
+    "de": "2026/12/28-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": false
+  },
+  "refresh": false
+}

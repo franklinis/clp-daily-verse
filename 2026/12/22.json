@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-22",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "அப்போஸ்தலர் 4:12",
+      "text": "அவராலேயன்றி வேறொருவராலும் இரட்சிப்பு இல்லை; நாம் இரட்சிக்கப்படும்படிக்கு வானத்தின் கீழெங்கும், மனுஷர்களுக்குள்ளே அவருடைய நாமமேயல்லாமல் வேறொரு நாமம் கட்டளையிடப்படவும் இல்லை என்றான்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Acts 4:12",
+      "text": "Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Apostelgeschichte 4,12",
+      "text": "Und ist in keinem andern-Heil, ist auch kein andrer Name unter dem Himmel den Menschen gegeben, darin wir sollen selig werden."
+    }
+  },
+  "topics": [
+    "salvation",
+    "Jesus"
+  ],
+  "images": {
+    "ta": "2026/12/22-ta.png",
+    "en": "2026/12/22-en.png",
+    "de": "2026/12/22-de.png"
+  },
+  "scene": "2026/12/22-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/22-ta.mp4",
+    "en": "2026/12/22-en.mp4",
+    "de": "2026/12/22-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": true
+  },
+  "refresh": false
+}
