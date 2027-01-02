@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-04",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "நீதிமொழிகள் 4:11",
+      "text": "ஞானமார்க்கத்தை நான் உனக்குப் போதித்தேன்; செவ்வையான பாதைகளிலே உன்னை நடத்தினேன்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Proverbs 4:11",
+      "text": "I have taught thee in the way of wisdom; I have led thee in right paths."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Sprüche 4,11",
+      "text": "Ich will dich den Weg der Weisheit führen; ich will dich auf rechter Bahn leiten."
+    }
+  },
+  "topics": [
+    "wisdom",
+    "learning",
+    "righteousness"
+  ],
+  "images": {
+    "ta": "2027/01/04-ta.png",
+    "en": "2027/01/04-en.png",
+    "de": "2027/01/04-de.png"
+  },
+  "scene": "2027/01/04-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2027/01/04-ta.mp4",
+    "en": "2027/01/04-en.mp4",
+    "de": "2027/01/04-de.mp4"
+  },
+  "narrated": true
+}

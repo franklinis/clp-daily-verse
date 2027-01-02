@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-26",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "சங்கீதம் 75:1",
+      "text": "உம்மைத் துதிக்கிறோம், தேவனே, உம்மைத் துதிக்கிறோம்; உமது நாமம் சமீபமாயிருக்கிறதென்று உமது அதிசயமான கிரியைகள் அறிவிக்கிறது."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Psalm 75:1",
+      "text": "Unto thee, O God, do we give thanks, unto thee do we give thanks: for that thy name is near thy wondrous works declare."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Psalm 75,1",
+      "text": "Wir danken dir, Gott, wir danken dir und verkündigen deine Wunder, daß dein Name so nahe ist."
+    }
+  },
+  "topics": [
+    "worship",
+    "praise",
+    "miracles"
+  ],
+  "images": {
+    "ta": "2026/12/26-ta.png",
+    "en": "2026/12/26-en.png",
+    "de": "2026/12/26-de.png"
+  },
+  "scene": "2026/12/26-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/26-ta.mp4",
+    "en": "2026/12/26-en.mp4",
+    "de": "2026/12/26-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": false
+  },
+  "refresh": false
+}

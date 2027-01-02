@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-30",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "லூக்கா 6:27-28",
+      "text": "எனக்குச் செவிகொடுக்கிற உங்களுக்கு நான் சொல்லுகிறேன்: உங்கள் சத்துருக்களைச் சிநேகியுங்கள்; உங்களைப் பகைக்கிறவர்களுக்கு நன்மைசெய்யுங்கள். உங்களைச் சபிக்கிறவர்களை ஆசீர்வதியுங்கள்; உங்களை நிந்திக்கிறவர்களுக்காக ஜெபம்பண்ணுங்கள்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Luke 6:27-28",
+      "text": "But I say unto you which hear, Love your enemies, do good to them which hate you, Bless them that curse you, and pray for them which despitefully use you."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Lukas 6,27-28",
+      "text": "Aber ich sage euch, die ihr zuhört: Liebet eure Feinde; tut denen wohl, die euch hassen; segnet die, so euch verfluchen und bittet für die, so euch beleidigen."
+    }
+  },
+  "topics": [
+    "obedience",
+    "blessing",
+    "prayer"
+  ],
+  "images": {
+    "ta": "2026/12/30-ta.png",
+    "en": "2026/12/30-en.png",
+    "de": "2026/12/30-de.png"
+  },
+  "scene": "2026/12/30-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/30-ta.mp4",
+    "en": "2026/12/30-en.mp4",
+    "de": "2026/12/30-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": true
+  },
+  "refresh": false
+}

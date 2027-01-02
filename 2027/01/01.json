@@ -1,0 +1,43 @@
+{
+  "date": "2027-01-01",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "யோசுவா 1:9",
+      "text": "நான் உனக்குக் கட்டளையிடவில்லையா? பலங்கொண்டு திடமனதாயிரு; திகையாதே, கலங்காதே, நீ போகும் இடமெல்லாம் உன் தேவனாகிய கர்த்தர் உன்னோடே இருக்கிறார் என்றார்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Joshua 1:9",
+      "text": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Josua 1,9",
+      "text": "Siehe, ich habe dir geboten, daß du getrost und freudig seist. Laß dir nicht grauen und entsetze dich nicht; denn der HERR, dein Gott, ist mit dir in allem, was du tun wirst."
+    }
+  },
+  "topics": [
+    "Strength"
+  ],
+  "images": {
+    "ta": "2027/01/01-ta.png",
+    "en": "2027/01/01-en.png",
+    "de": "2027/01/01-de.png"
+  },
+  "scene": "2027/01/01-scene.jpg",
+  "buffer": {},
+  "refresh": false,
+  "announce": "new",
+  "revision": 2,
+  "videos": {
+    "ta": "2027/01/01-ta.mp4",
+    "en": "2027/01/01-en.mp4",
+    "de": "2027/01/01-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": false
+  }
+}

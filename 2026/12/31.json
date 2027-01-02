@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-31",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "1 தீமோத்தேயு 6:12",
+      "text": "விசுவாசத்தின் நல்ல போராட்டத்தைப் போராடு, நித்தியஜீவனைப் பற்றிக்கொள்; அதற்காகவே நீ அழைக்கப்பட்டாய்; அநேக சாட்சிகளுக்கு முன்பாக நல்ல அறிக்கை பண்ணினவனுமாயிருக்கிறாய்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "1 Timothy 6:12",
+      "text": "Fight the good fight of faith, lay hold on eternal life, whereunto thou art also called, and hast professed a good profession before many witnesses."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "1. Timotheus 6,12",
+      "text": "Kämpfe den guten Kampf des Glaubens; ergreife das ewige Leben, dazu du auch berufen bist und bekannt hast ein gutes Bekenntnis vor vielen Zeugen."
+    }
+  },
+  "topics": [
+    "eternal life",
+    "faith",
+    "overcoming",
+    "acknowledging",
+    "confession",
+    "spiritual warfare"
+  ],
+  "images": {
+    "ta": "2026/12/31-ta.png",
+    "en": "2026/12/31-en.png",
+    "de": "2026/12/31-de.png"
+  },
+  "scene": "2026/12/31-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/31-ta.mp4",
+    "en": "2026/12/31-en.mp4",
+    "de": "2026/12/31-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": true
+  },
+  "refresh": false
+}

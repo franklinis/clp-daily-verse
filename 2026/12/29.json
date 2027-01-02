@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-29",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "நீதிமொழிகள் 18:22",
+      "text": "மனைவியைக் கண்டடைகிறவன் நன்மையானதைக் கண்டடைகிறான்; கர்த்தரால் தயையும் பெற்றுக்கொள்ளுகிறான்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Proverbs 18:22",
+      "text": "Whoso findeth a wife findeth a good thing, and obtaineth favour of the LORD."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Sprüche 18,22",
+      "text": "Wer eine Ehefrau findet, der findet etwas Gutes und kann guter Dinge sein im HERRN."
+    }
+  },
+  "topics": [
+    "blessing",
+    "marriage",
+    "seeking"
+  ],
+  "images": {
+    "ta": "2026/12/29-ta.png",
+    "en": "2026/12/29-en.png",
+    "de": "2026/12/29-de.png"
+  },
+  "scene": "2026/12/29-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/29-ta.mp4",
+    "en": "2026/12/29-en.mp4",
+    "de": "2026/12/29-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": false
+  },
+  "refresh": false
+}

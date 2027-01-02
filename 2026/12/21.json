@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-21",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "எபிரெயர் 11:6",
+      "text": "விசுவாசமில்லாமல் தேவனுக்குப் பிரியமாயிருப்பது கூடாதகாரியம்; ஏனென்றால், தேவனிடத்தில் சேருகிறவன் அவர் உண்டென்றும், அவர் தம்மைத் தேடுகிறவர்களுக்குப் பலன் அளிக்கிறவரென்றும் விசுவாசிக்கவேண்டும்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Hebrews 11:6",
+      "text": "But without faith it is impossible to please him: for he that cometh to God must believe that he is, and that he is a rewarder of them that diligently seek him."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Hebräer 11,6",
+      "text": "Aber ohne Glauben ist's unmöglich, Gott zu gefallen; denn wer zu Gott kommen will, der muß glauben, daß er sei und denen, die ihn suchen, ein Vergelter sein werde."
+    }
+  },
+  "topics": [
+    "faith",
+    "joy",
+    "reward",
+    "seeking"
+  ],
+  "images": {
+    "ta": "2026/12/21-ta.png",
+    "en": "2026/12/21-en.png",
+    "de": "2026/12/21-de.png"
+  },
+  "scene": "2026/12/21-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/21-ta.mp4",
+    "en": "2026/12/21-en.mp4",
+    "de": "2026/12/21-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": false
+  },
+  "refresh": false
+}

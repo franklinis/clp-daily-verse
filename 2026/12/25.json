@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-25",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "லூக்கா 2:11",
+      "text": "இன்று கர்த்தராகிய கிறிஸ்து என்னும் இரட்சகர் உங்களுக்குத் தாவீதின் ஊரிலே பிறந்திருக்கிறார்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Luke 2:11",
+      "text": "For unto you is born this day in the city of David a Saviour, which is Christ the Lord."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Lukas 2,11",
+      "text": "Denn euch ist heute der Heiland geboren, welcher ist Christus, der HERR, in der Stadt Davids."
+    }
+  },
+  "topics": [
+    "Savior",
+    "Messiah",
+    "christmas"
+  ],
+  "images": {
+    "ta": "2026/12/25-ta.png",
+    "en": "2026/12/25-en.png",
+    "de": "2026/12/25-de.png"
+  },
+  "scene": "2026/12/25-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2026/12/25-ta.mp4",
+    "en": "2026/12/25-en.mp4",
+    "de": "2026/12/25-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": true
+  },
+  "refresh": false
+}

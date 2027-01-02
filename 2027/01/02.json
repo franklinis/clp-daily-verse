@@ -1,0 +1,43 @@
+{
+  "date": "2027-01-02",
+  "verses": {
+    "ta": {
+      "lang": "ta",
+      "reference": "எபிரெயர் 7:25",
+      "text": "மேலும், தமது மூலமாய் தேவனிடத்தில் சேருகிறவர்களுக்காக வேண்டுதல்செய்யும்படிக்கு அவர் எப்பொழுதும் உயிரோடிருக்கிறவராகையால் அவர்களை முற்றுமுடிய இரட்சிக்க வல்லவராயுமிருக்கிறார்."
+    },
+    "en": {
+      "lang": "en",
+      "reference": "Hebrews 7:25",
+      "text": "Wherefore he is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them."
+    },
+    "de": {
+      "lang": "de",
+      "reference": "Hebräer 7,25",
+      "text": "Daher kann er auch selig machen immerdar, die durch ihn zu Gott kommen, und lebt immerdar und bittet für sie."
+    }
+  },
+  "topics": [
+    "eternal life",
+    "Savior",
+    "salvation"
+  ],
+  "images": {
+    "ta": "2027/01/02-ta.png",
+    "en": "2027/01/02-en.png",
+    "de": "2027/01/02-de.png"
+  },
+  "scene": "2027/01/02-scene.jpg",
+  "buffer": {},
+  "videos": {
+    "ta": "2027/01/02-ta.mp4",
+    "en": "2027/01/02-en.mp4",
+    "de": "2027/01/02-de.mp4"
+  },
+  "narrated": true,
+  "app": {
+    "posts": 11,
+    "approved": false
+  },
+  "refresh": false
+}
